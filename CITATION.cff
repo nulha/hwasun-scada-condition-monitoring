@@ -6,6 +6,7 @@ version: "1.0.0"
 date-released: "2026-12-19"
 license: MIT
 repository-code: "https://github.com/nulha/hwasun-scada-condition-monitoring"
+doi: "10.5281/zenodo.25405289"
 authors:
   - family-names: Jang
     given-names: Haneul

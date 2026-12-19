@@ -14,7 +14,7 @@ The raw data are public but are not redistributed here. The section [Data](#data
 [Execution order](#execution-order) lists every step from the raw files to the tables and figures. The result files that the tables
 are made from are included, so the tables can be regenerated without the raw data ([Quick check](#quick-check-without-the-raw-data)).
 
-Repository: https://github.com/nulha/hwasun-scada-condition-monitoring
+Archived release: https://doi.org/10.5281/zenodo.25405289 (version 1.0.0). Repository: https://github.com/nulha/hwasun-scada-condition-monitoring
 
 ## Contents
 
