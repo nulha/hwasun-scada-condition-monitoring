@@ -1,0 +1,12 @@
+# raw data and anything derived from it at hourly resolution (see README, section Data)
+/data/
+work/rev1/obs/
+*.pkl
+*.pt
+# written by the pipeline
+*.log
+logs/
+/paper/
+__pycache__/
+*.pyc
+.venv/

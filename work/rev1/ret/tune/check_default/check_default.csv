@@ -1,0 +1,4 @@
+method,units,scenarios,max_abs_diff_test_nmae_pp,max_abs_diff_prediction_kw,skipped_equal
+NN,32,"full,m1,m3,w2",0.0,0.0,True
+DE,32,"full,m1,m3,w2",0.0,0.0,True
+LSTM,32,"full,m1,m3,w2",0.0,0.0,True

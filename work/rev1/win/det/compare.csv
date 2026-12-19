@@ -1,0 +1,15 @@
+file,rows_new,rows_det,rows_compared,same_rows,columns,max_abs_diff
+main_rows.csv,13680,13680,13680,True,41,0.0
+main_rows42.csv,3420,3420,3420,True,21,0.0
+abl_rows.csv,3960,3960,3960,True,21,0.0
+charts_rows.csv,19440,19440,19440,True,21,0.0
+half_rows.csv,5940,5940,5940,True,21,0.0
+charts_val.csv,1260,1260,1260,True,1,0.0
+preq.csv,1320,1320,1320,True,5,0.0
+iec_check.csv,60,60,60,True,2,0.0
+d9_thresholds.csv,684,684,684,True,8,0.0
+d9_rows.csv,37620,37620,37620,True,5,0.0
+main_win.pkl,706800,706800,706800,True,11,0.0
+main_win42.pkl,167352,167352,167352,True,6,0.0
+abl_win.pkl,204600,204600,204600,True,6,0.0
+charts_win.pkl,1004400,1004400,1004400,True,6,0.0

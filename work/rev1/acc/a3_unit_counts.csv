@@ -1,0 +1,9 @@
+scenario,all,1 not trained (too few normal hours),2 no evaluation hours in the test quarter,3 R1: no operating hours in training,5 in Table 1
+w2,80,15,3,0,62
+m1,80,7,7,1,65
+m3,80,1,11,1,67
+m6,80,0,11,1,68
+m12,80,0,11,0,69
+full,80,0,11,0,69
+lowwind,80,0,11,0,69
+summer,80,0,47,0,33

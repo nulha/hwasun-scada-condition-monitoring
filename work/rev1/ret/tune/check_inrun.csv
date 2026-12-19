@@ -1,0 +1,6 @@
+method,run_on,units,skipped,default_chosen,default_units_compared,max_diff_prediction_kw,max_diff_test_nmae_pp,default_refit_units,max_diff_default_refit_pp,skipped_differs_from_stored
+GBM,this machine,617,23,62,62,0.0,0.0,505.0,0.0,0
+NN,this machine,617,23,148,148,0.0,0.0,,,0
+DE,this machine,617,23,25,25,0.0,0.0,,,0
+LSTM,second machine,457,23,38,38,0.0,0.0,,,0
+GP,second machine,457,23,279,279,0.0,0.0,403.0,0.0,0

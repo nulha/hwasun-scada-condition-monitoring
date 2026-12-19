@@ -1,0 +1,3 @@
+station,elevation_m,forecast_hours,obs_temperature,obs_dew_point,obs_pressure,pressure_reported,from_second_archive,first,last
+Gwangju,74.0,40996,38420,38351,38397,38397,3039,2021-01-01 09:00:00,2026-01-01 08:00:00
+Suncheon,166.9,40996,38376,38357,38477,38474,3082,2021-01-01 09:00:00,2026-01-01 08:00:00

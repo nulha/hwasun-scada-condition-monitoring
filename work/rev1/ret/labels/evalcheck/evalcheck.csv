@@ -1,0 +1,16 @@
+file,rows_check,rows_stored,rows_matched,max_abs_diff,column,text_mismatches
+sota_acc_r1.csv,54,72,54,0.0,,0
+sota_acc_paired_r1.csv,84,112,84,0.0,,0
+det_sota_r1.csv,13200,13200,13200,0.0,,0
+det_sota_paired_r1.csv,1368,1368,1368,0.0,,0
+preq_sota_r1.csv,2400,2400,2400,0.0,,0
+acc_v3_r1.csv,42,84,42,0.0,,0
+sel_choice_r1.csv,60,80,60,0.0,,0
+det_v3_r1.csv,2820,2820,2820,0.0,,0
+abl_v3_r1.csv,3960,3960,3960,0.0,,0
+farm_v3_r1.csv,360,360,360,0.0,,0
+det_v3_paired_r1.csv,108,108,108,0.0,,0
+abl_v3_paired_r1.csv,84,84,84,0.0,,0
+abl_v3_paired_fold_r1.csv,12,12,12,0.0,,0
+sel_map_r1.pkl,60,80,60,0.0,,0
+drop_r1.txt,1,1,1,0.0,,0

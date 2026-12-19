@@ -1,0 +1,8 @@
+check,rows,max_abs_det,max_abs_threshold,max_abs_episodes
+"5 % derating, rule preq, against preqx.csv",396,0.0,0.0,0.0
+"5 % derating, rule preq_eq1, against preqx.csv",396,0.0,0.0,0.0
+"5 % derating, rule cal, against preqx.csv",396,0.0,0.0,0.0
+"5 % derating, rule cal_eq1, against preqx.csv",396,0.0,0.0,0.0
+"5 % derating, rule matched, against preqx.csv",396,0.0,0.0,0.0
+"eleven faults, 19 methods, rule matched, against main_rows.csv det_@1 (double precision there)",7524,0.0,,
+"eleven faults, 19 methods, rule cal, against main_rows.csv det_cal (double precision there)",7524,0.0,,

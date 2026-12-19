@@ -1,0 +1,15 @@
+{
+  "title": "Analysis code and processed results for 'Quantifying the Benefit of Physical Constraints and Cross-Turbine Consistency in SCADA-Based Condition Monitoring of Wind Turbines'",
+  "upload_type": "software",
+  "description": "<p>Analysis code and processed result files of the paper 'Quantifying the Benefit of Physical Constraints and Cross-Turbine Consistency in SCADA-Based Condition Monitoring of Wind Turbines' (Jang, Jeong, Song, Joo and Kang; submitted to Machines). The repository contains the labeling rules, the training of the normal power models, the residual scales, the cross-turbine score and the control charts, the fault injection, the statistics (fold bootstrap, Holm adjustment) and the scripts that write the tables and figures, together with the fold-level accuracy and detection results and the alarm episodes of the field case study. The raw SCADA data and weather forecasts are public and are not redistributed; the README says where to obtain them and in which order to run the scripts.</p>",
+  "creators": [
+    {"name": "Jang, Haneul", "affiliation": "Hanyang University"},
+    {"name": "Jeong, Seongjun", "affiliation": "Hanyang University"},
+    {"name": "Song, Gihoon", "affiliation": "Hanyang University"},
+    {"name": "Joo, Woojae", "affiliation": "Hanyang University"},
+    {"name": "Kang, Changmook", "affiliation": "Hanyang University"}
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": ["wind turbine", "condition monitoring", "SCADA", "physics-informed neural network", "fault detection"]
+}

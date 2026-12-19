@@ -1,0 +1,3 @@
+station,hours,forecast_below0,observed_below0,both,agreement_pct,forecast_below0_confirmed_pct,observed_below0_found_pct
+Gwangju,21377,2609,2619,2280,96.87514618515226,87.38980452280568,87.0561282932417
+Suncheon,21398,2611,2867,2181,94.78455930460791,83.53121409421678,76.07254970352285

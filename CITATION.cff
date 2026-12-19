@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this code or these result files, please cite the paper given under preferred-citation."
+title: "Analysis code and processed results for 'Quantifying the Benefit of Physical Constraints and Cross-Turbine Consistency in SCADA-Based Condition Monitoring of Wind Turbines'"
+type: software
+version: "1.0.0"
+date-released: "2026-12-19"
+license: MIT
+repository-code: "https://github.com/nulha/hwasun-scada-condition-monitoring"
+authors:
+  - family-names: Jang
+    given-names: Haneul
+    affiliation: "Department of Electrical Engineering, Hanyang University, Seoul, Republic of Korea"
+  - family-names: Jeong
+    given-names: Seongjun
+    affiliation: "Department of Electrical Engineering, Hanyang University, Seoul, Republic of Korea"
+  - family-names: Song
+    given-names: Gihoon
+    affiliation: "Department of Artificial Intelligence, Hanyang University, Seoul, Republic of Korea"
+  - family-names: Joo
+    given-names: Woojae
+    affiliation: "Department of Electrical Engineering, Hanyang University, Seoul, Republic of Korea"
+  - family-names: Kang
+    given-names: Changmook
+    affiliation: "Department of Electrical Engineering and Department of Artificial Intelligence, Hanyang University, Seoul, Republic of Korea"
+keywords:
+  - wind turbine
+  - condition monitoring
+  - SCADA
+  - physics-informed neural network
+  - fault detection
+preferred-citation:
+  type: article
+  title: "Quantifying the Benefit of Physical Constraints and Cross-Turbine Consistency in SCADA-Based Condition Monitoring of Wind Turbines"
+  authors:
+    - family-names: Jang
+      given-names: Haneul
+    - family-names: Jeong
+      given-names: Seongjun
+    - family-names: Song
+      given-names: Gihoon
+    - family-names: Joo
+      given-names: Woojae
+    - family-names: Kang
+      given-names: Changmook
+  journal: "Machines"
+  year: 2026
+  status: submitted

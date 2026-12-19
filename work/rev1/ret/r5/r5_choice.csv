@@ -1,0 +1,8 @@
+setting,NN,PINNspec(b=0.03),PINNspec(b=0.1),PINNspec(b=0.3),PINNspec(b=1)
+default,0,8,2,0,0
+bound9_13,0,8,2,0,0
+bound10_14,0,8,2,0,0
+betz0.03,0,8,2,0,0
+betz0.3,0,8,2,0,0
+kappa0.02,0,10,0,0,0
+kappa0.1,0,9,1,0,0

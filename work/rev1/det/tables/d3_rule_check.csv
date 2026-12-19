@@ -1,0 +1,2 @@
+rows,same_threshold_share,top_lower_share,top_higher_share,max_abs_det_diff,mean_abs_det_diff,mean_det_published_rule,mean_det_top_rule
+12540,0.8368421052631579,0.04736842105263158,0.11578947368421053,0.8333333333333334,0.015118238097714643,0.5138111552349253,0.5165499083058437

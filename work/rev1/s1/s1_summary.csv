@@ -1,0 +1,4 @@
+table,comparisons,marked,holm_t,holm_boot,holm_signflip,note
+detection (5 % derating),96,54,12,32.0,0,"first-version rows: 49 marked, 12 after Holm over 84, 12 after Holm over 96; added rows: 5 marked, 0 after Holm over 96"
+detection without the event turbine-quarters,96,53,13,,0,first-version rows: 49 marked; added rows: 4 marked; proposed lower among the marked: 1
+accuracy,48,33,14,23.0,0,both tests: 14; bootstrap only: 9; t test only: 0
